@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Vistula · Team Project</p>
+        <h1>Task Manager</h1>
+        <p>Student ID: <span id="student-id">73716</span></p>
+      </div>
+      <a id="contribution-link" href="contribution.html">Team contribution</a>
+    </header>
+
+    <section class="panel">
+      <h2>Add or edit a task</h2>
+      <form id="task-form">
+        <label for="task-title">Task title</label>
+        <input id="task-title" type="text" required>
+
+        <label for="task-description">Description</label>
+        <textarea id="task-description" rows="3"></textarea>
+
+        <div class="form-buttons">
+          <button id="task-submit" type="submit">Add Task</button>
+          <button id="cancel-edit" type="button" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <p id="status-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Your tasks</h2>
+      <div id="task-list"></div>
+    </section>
+  </main>
+</body>
+</html>
