@@ -18,5 +18,5 @@ HTML, CSS, JavaScript, Supabase PostgreSQL REST API, and GitHub Pages.
 
 ## Team collaboration
 
-- My Pull Request to my partner’s repository: add link after merge
-- My partner’s Pull Request to this repository: add link after merge
+- My Pull Request to my partner's repository: https://github.com/celebixalid0-collab/vistula-task-manager/pull/1
+- My partner's Pull Request to this repository: https://github.com/SoundwaveTheSuperior/vistula-task-manager/pull/1
